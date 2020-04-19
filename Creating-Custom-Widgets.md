@@ -2,8 +2,8 @@ To build your own extensions for the editor popup you need to familiarize yourse
 
 - The [W3C Web Annotation](https://www.w3.org/TR/annotation-model/) concept of __annotation bodies__
 - Editor __widgets__ and how they relate to annotation bodies
-- Also, check the [Guided Tour](https://github.com/recogito/recogito-client-core/wiki/Guided-Tour) and
-  the instructions on [Setting up your dev environment](https://github.com/recogito/recogito-client-core/wiki/Development-Environment-Setup) on this Wiki
+- Also, check the [Guided Tour](https://github.com/recogito/recogito-client-core/wiki/Guided-Tour), and
+  the [Dev Environment Setup](https://github.com/recogito/recogito-client-core/wiki/Development-Environment-Setup) instructions on this Wiki
 
 [[images/recogito-editor-example.png]]
 
