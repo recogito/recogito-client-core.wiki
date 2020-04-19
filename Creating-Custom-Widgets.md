@@ -53,9 +53,7 @@ particular types of __bodies__. For example, the
 [CommentWidget](https://github.com/recogito/recogito-client-core/blob/master/src/editor/widgets/comment/CommentWidget.jsx)
 handles `TextualBody` nodes with purpose `commenting` or `replying`. The 
 [TagWidget](https://github.com/recogito/recogito-client-core/blob/master/src/editor/widgets/tag/TagWidget.jsx)
-takes care of `TextualBody` nodes with purpose `tagging`.
-
-Want to support a new type of body? Make a new widget for it! 
+takes care of `TextualBody` nodes with purpose `tagging`. Want to support a new type of body? Make a new widget for it and append it to the Editor!
 
 # The Editor React Component
 
