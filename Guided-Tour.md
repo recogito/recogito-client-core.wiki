@@ -1,3 +1,7 @@
+__recogito-client-core__ is a JavaScript module containing common base functions, classes and components
+for the [RecogitoJS](https://github.com/recogito/recogito-js) and 
+[Annotorious](https://github.com/recogito/annotorious) annotation libraries. 
+
 Below is a (simplified and abbreviated) overview of the __recogito-client-core__ project layout. 
 
 ``` 
