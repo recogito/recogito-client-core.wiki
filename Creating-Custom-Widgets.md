@@ -40,6 +40,7 @@ purposes - `commenting` and `tagging`.
 
 # Editor Widgets
 
+
 ...
 
 The [Editor](https://github.com/recogito/recogito-client-core/blob/master/src/editor/Editor.jsx) 
@@ -68,4 +69,9 @@ widgets: the [CommentWidget](https://github.com/recogito/recogito-client-core/bl
 [TagWidget](https://github.com/recogito/recogito-client-core/blob/master/src/editor/widgets/tag/TagWidget.jsx).
 
 
+The way things work is that the editor is just a container for any number of "widgets". Each widgets gets the annotation (#W3C #WebAnno standard) and renders whatever parts it's concerned with.
+
+E.g. the tag widget takes care of all TextualBody nodes with purpose=tagging, the comment widget handles TextualBody nodes with purpose=commenting or replying, and so on. In other words: each widget is a GUI component for specific #WebAnno standard body types.
+
+Want to support a new type of body? Make a widget for it and attach it to the editor!
 
