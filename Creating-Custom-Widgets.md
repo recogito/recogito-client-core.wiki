@@ -48,7 +48,7 @@ The [Editor](https://github.com/recogito/recogito-client-core/blob/master/src/ed
 is the popup that appears when an annotation is selected in RecogitoJS or Annotorious. It handles 
 some basic general concerns (like popup positioning and managing the editing state), and provides an API
 to the outside world for listening to annotation create, update and delete events. Otherwise though, it 
-is just a shell for __widgets__, and it’s up to the application to choose which widgets to append.
+is just a shell for __widgets__, and it’s up to the application to choose which widgets to insert.
 
 __Widgets__ are child components to the editor, and implement user interface representations for
 particular types of __bodies__. For example, the 
