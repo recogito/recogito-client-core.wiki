@@ -48,14 +48,14 @@ some basic general concerns (like popup positioning and managing the editing sta
 to the outside world for listening to annotation create, update and delete events. Otherwise though, it 
 is just a shell for __widgets__.
 
-__Widgets__ provide a user interface representation to __bodies__. Each widget has access to the full
-annotation, and pick out the types of bodies it knows how to render. For example, the 
+__Widgets__ are child components of the editor that implement a user interface representation to
+particular types of __bodies__. For example, the 
 [CommentWidget](https://github.com/recogito/recogito-client-core/blob/master/src/editor/widgets/comment/CommentWidget.jsx)
 handles `TextualBody` nodes with purpose `commenting` or `replying`. The 
 [TagWidget](https://github.com/recogito/recogito-client-core/blob/master/src/editor/widgets/tag/TagWidget.jsx)
 takes care of `TextualBody` nodes with purpose `tagging`.
 
-Want to support a new type of body? Make a new widget for it!
+Want to support a new type of body? Make a new widget for it! 
 
 # The Editor React Component
 
