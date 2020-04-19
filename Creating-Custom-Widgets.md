@@ -38,7 +38,7 @@ purposes - `commenting` and `tagging`.
 }
 ```
 
-
+[[images/recogito-editor-example.png]]
 
 # Editor Widgets
 
