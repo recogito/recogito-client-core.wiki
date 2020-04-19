@@ -10,7 +10,7 @@ To build your own extensions for the editor popup you need to familiarize yourse
 # Annotation Bodies
 
 In the terminology of the  [W3C Web Annotation](https://www.w3.org/TR/annotation-model/) spec, an 
-annotation consists of multiple __bodies__ - data structures that each represent one piece of the
+annotation consists of multiple __bodies__ - data structures that each represent one "piece" of the
 annotation. For example, if an annotation consists of one comment and multiple tags, then each is 
 encoded as one body in the data structure.
 
