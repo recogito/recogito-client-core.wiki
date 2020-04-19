@@ -23,7 +23,7 @@ To build your own extensions for the editor popup you need to familiarize yourse
     "purpose": "tagging"
   }],
 
-  # ...
+  ...
 
 }
 ```
