@@ -41,8 +41,7 @@ to annotation create, update and delete events, but is otherwise just a shell fo
   onAnnotationCreated={this.onCreateOrUpdateAnnotation('onAnnotationCreated')}
   onAnnotationUpdated={this.onCreateOrUpdateAnnotation('onAnnotationUpdated')}
   onAnnotationDeleted={this.onDeleteAnnotation}
-  onCancel={this.onCancelAnnotation}
->
+  onCancel={this.onCancelAnnotation}>
   <CommentWidget />
   <TagWidget />
 </Editor>
