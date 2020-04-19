@@ -1,0 +1,1 @@
+__[Back to Wiki Home](https://github.com/recogito/recogito-client-core/wiki)__ | __[Annotorious Wiki](https://github.com/recogito/annotorious/wiki)__
