@@ -1,5 +1,3 @@
-__!!! work in progress - just a draft doc with notes for now !!!__
-
 To build your own extensions for the editor popup you need to familiarize yourself with two concepts:
 
 - The [W3C Web Annotation](https://www.w3.org/TR/annotation-model/) concept of __annotation bodies__
@@ -7,6 +5,28 @@ To build your own extensions for the editor popup you need to familiarize yourse
 
 # Annotation Bodies
 
+```json
+{ 
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "#ce0ed291-766b-4763-8e91-90ce1d04e706",
+  "type": "Annotation",
+  "body": [{
+    "type": "TextualBody",
+    "value": "This is a comment"
+  }, {
+    "type": "TextualBody",
+    "value": "A Tag",
+    "purpose": "tagging"
+ }, {
+   "type": "TextualBody",
+   "value": "Another Tag",
+   "purpose": "tagging"
+ }],
+
+ ...
+
+}
+```
 ...
 
 # Editor Widgets
