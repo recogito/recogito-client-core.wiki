@@ -1,9 +1,9 @@
 __!!! work in progress - just a draft doc with notes for now !!!__
 
-To build your own widgets for the editor popup you need to familiarize yourself with two concepts:
+To build your own extensions for the editor popup you need to familiarize yourself with two concepts:
 
 - The [W3C Web Annotation](https://www.w3.org/TR/annotation-model/) concept of __annotation bodies__
-- Editor widgets
+- Editor __widgets__
 
 # Annotation Bodies
 
