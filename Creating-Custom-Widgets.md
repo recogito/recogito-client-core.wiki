@@ -14,10 +14,6 @@ annotation consists of multiple __bodies__ - data structures that each represent
 annotation. For example, if an annotation consists of one comment and multiple tags, then each is 
 encoded as one body in the data structure.
 
-In order to indicate the type of body, the W3C model defines a `type` field, and an extra (optional) 
-`purpose` field. For example, tags and comments are both of type `TextualBody`, but with different 
-purposes - `commenting` and `tagging`.
-
 ```
 { 
   "@context": "http://www.w3.org/ns/anno.jsonld",
@@ -41,6 +37,10 @@ purposes - `commenting` and `tagging`.
 
 }
 ```
+
+To specify the type of body, the W3C model has a `type` field, and an extra (optional) 
+`purpose`. For example, tags and comments are both of type `TextualBody`, but with different 
+purposes - `commenting` and `tagging`.
 
 # Editor Widgets
 
