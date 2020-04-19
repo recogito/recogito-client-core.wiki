@@ -22,3 +22,27 @@ Below is a (simplified and abbreviated) overview of the __recogito-client-core__
   |- /default
   |- theme.scss
 ```
+
+# 📁 src
+
+The project source folder. 
+
+- __index.js__ is the main exports file for the module
+- __WebAnnotation__
+- __TextAnnotator__
+
+## 📁 editor
+
+## 📁 highlighter
+
+## 📁 selection
+
+## 📁 relations
+
+## 📁 utils
+
+# 📁 test
+
+# 📁 themes
+
+
