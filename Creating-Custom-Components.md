@@ -18,8 +18,10 @@ $ cd ..
 $ cd annotorious
 $ npm install
 $ npm link @recogito/recogito-client-core
-```
 
+# Annotorious now uses your local clone of recogito-client-core, not the published NPM package
+$ npm start
+```
 
 
 
