@@ -5,8 +5,8 @@ __recogito-client-core__. To make this work, you have to `npm link` your local p
   [Annotorious](https://github.com/recogito/annotorious) repositories
 - Clone [this repository](https://github.com/recogito/recogito-client-core)
 - Run `npm install` in all repositories to install dependencies
-- Link your local clone of __recogito-client-core__, so that your code changes
-  to recogito-client-core will be reflected in RecogitoJS/Annotorious
+- Link your local clone of __recogito-client-core__, so that changes to
+  recogito-client-core will be reflected in RecogitoJS/Annotorious
 
 ```shell
 $ cd recogito-client-core
