@@ -15,11 +15,13 @@ $ npm install
 $ npm link
 $ cd ..
 
+# Procedure for RecogitoJS is identical
 $ cd annotorious
 $ npm install
 $ npm link @recogito/recogito-client-core
 
-# Annotorious now uses your local clone of recogito-client-core, not the published NPM package
+# Annotorious now uses your local clone of recogito-client-core
+# instead of the latest published NPM package
 $ npm start
 ```
 
