@@ -79,6 +79,6 @@ RecogitoJS, instantiation happens in the [TextAnnotator component](https://githu
 When the Editor gets created, it passes the annotation to the widget through `props.annotation`. Furthermore,
 it attaches a number of event callbacks. These allow the widget to trigger changes to the annotation bodies:
 
-- `props.onAppendBody` for appending a new body to the annotation (e.g. when the user creates a new tag)
+- `props.onAppendBody` for appending a new body to the annotation
 - `props.onUpdateBody` to change an existing body
 - `props.onRemoveBody` to delete an existing body from the annotation
