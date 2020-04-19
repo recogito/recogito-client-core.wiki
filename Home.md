@@ -12,5 +12,5 @@ __Table of Contents__
 
 - [Contributing](https://github.com/recogito/recogito-client-core/wiki/Contributing)
   - [Guided tour of the codebase](https://github.com/recogito/recogito-client-core/wiki/Guided-Tour)
-  - [Creating custom editor components](https://github.com/recogito/recogito-client-core/wiki/Creating-Custom-Components)
+  - [Creating custom editor widgets](https://github.com/recogito/recogito-client-core/wiki/Creating-Custom-Widgets)
 - [API Reference](https://github.com/recogito/recogito-client-core/wiki/API-Reference)
