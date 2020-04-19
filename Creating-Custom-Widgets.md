@@ -43,7 +43,7 @@ purposes - `commenting` and `tagging`.
 # Editor Widgets
 
 The [Editor](https://github.com/recogito/recogito-client-core/blob/master/src/editor/Editor.jsx) 
-in a [React](https://reactjs.org/) component that manages the popup that appears when an annotation
+is a [React](https://reactjs.org/) component that manages the popup that appears when an annotation
 is created or selected in RecogitoJS or Annotorious. It handles some basic general concerns (like
 popup positioning and managing the editing state), and provides an API to the outside world for listening 
 to annotation create, update and delete events, but is otherwise just a shell for __widgets__.
