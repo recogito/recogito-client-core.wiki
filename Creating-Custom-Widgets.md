@@ -74,7 +74,6 @@ RecogitoJS, instantiation happens in the [TextAnnotator component](https://githu
 </Editor>
 ```
 
-When an application instantiates an editor, it can choose the __widgets__ to use by appending
-them as children (see above). The standard layout in RecogitoJS and Annotorious is an editor with two 
-widgets: the  and the
+## Anatomy of a Widget
 
+...
