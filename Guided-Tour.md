@@ -1,6 +1,11 @@
-__recogito-client-core__ is a utility module that includes core functionality for the 
-[RecogitoJS](https://github.com/recogito/recogito-js) and [Annotorious](https://github.com/recogito/annotorious) 
-annotation libraries. recogito-client-core does not...
+__recogito-client-core__ is a utility module with core classes, functions and user interface components
+for text and image annotation. recogito-client-core __is not__, and __does not include__ an actual 
+application. If you are looking for a ready-to-use annotation tool, to drop into your web page or app,
+you are probably looking for [RecogitoJS](https://github.com/recogito/recogito-js) or 
+[Annotorious](https://github.com/recogito/annotorious), which both use components from this library.
+
+If, however, you are looking at building your own annotation from scratch, or want to extend RecogitoJS 
+or Annotorious with your own components, then you've come to the right place!
 
 Below is a (simplified and abbreviated) overview of the __recogito-client-core__ project layout. 
 
