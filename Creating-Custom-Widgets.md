@@ -17,11 +17,13 @@ To build your own extensions for the editor popup you need to familiarize yourse
     "type": "TextualBody",
     "value": "A Tag",
     "purpose": "tagging"
- }, {
-   "type": "TextualBody",
-   "value": "Another Tag",
-   "purpose": "tagging"
- }],
+  }, {
+    "type": "TextualBody",
+    "value": "Another Tag",
+    "purpose": "tagging"
+  }],
+
+  # ...
 
 }
 ```
