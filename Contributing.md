@@ -8,5 +8,5 @@ To contribute to __recogito-client-core__, simply fork [our repository](https://
 - Run `npm run build` to build a distribution bundle
 - The distribution files will be in the `dist` folder
 
-Need to find your way around in the source code? Read our [Guided Tour of the Codebase](https://github.com/recogito/recogito-client-core/wiki/Guided-Tour). Be sure to check our
-[instructions for setting up your development environment](https://github.com/recogito/recogito-client-core/wiki/Development-Environment-Setup) before getting started.
+Need to find your way around in the source code? Read our [Guided Tour of the Codebase](https://github.com/recogito/recogito-client-core/wiki/Guided-Tour), and check our
+[instructions for setting up your development environment](https://github.com/recogito/recogito-client-core/wiki/Development-Environment-Setup).
