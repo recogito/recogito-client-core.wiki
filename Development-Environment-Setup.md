@@ -1,6 +1,6 @@
 When working on __RecogitoJS__ or __Annotorious__, you will often run into situations where you will 
-want to modify code in RecogitoJS/Annotorious, as well as in __recogito-client-core__. To make this
-work, you have to `npm link` your local projects.
+also need to modify code in __recogito-client-core__. To make this work, you have to `npm link` your local 
+projects.
 
 - Clone the [RecogitoJS](https://github.com/recogito/recogito-js) and/or 
   [Annotorious](https://github.com/recogito/annotorious) repositories
