@@ -10,7 +10,7 @@ ready-to-use annotation system, to just drop into your web page or app, you are 
 under the hood. If, however, you are looking to build your own annotation tool from scratch, or want to 
 extend RecogitoJS or Annotorious with your own components, then you've come to the right place.
 
-__Contents__
+__Table of Contents__
 
 - [Contributing to __recogito-client-core__](https://github.com/recogito/recogito-client-core/wiki/Contributing)
   - [Guided tour of the codebase](https://github.com/recogito/recogito-client-core/wiki/Guided-Tour)
