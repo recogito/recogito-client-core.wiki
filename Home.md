@@ -10,7 +10,7 @@ extend RecogitoJS or Annotorious with your own components, then you've come to t
 
 __Table of Contents__
 
-- [Contributing to __recogito-client-core__](https://github.com/recogito/recogito-client-core/wiki/Contributing)
+- [Contributing](https://github.com/recogito/recogito-client-core/wiki/Contributing)
   - [Guided tour of the codebase](https://github.com/recogito/recogito-client-core/wiki/Guided-Tour)
   - [Creating custom editor components](https://github.com/recogito/recogito-client-core/wiki/Creating-Custom-Components)
 - [API Reference](https://github.com/recogito/recogito-client-core/wiki/API-Reference)
