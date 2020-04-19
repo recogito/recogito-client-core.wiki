@@ -12,6 +12,6 @@ __Table of Contents__
 
 - [Contributing](https://github.com/recogito/recogito-client-core/wiki/Contributing)
   - [Guided tour of the codebase](https://github.com/recogito/recogito-client-core/wiki/Guided-Tour)
-  - [Setting up a development environment](https://github.com/recogito/recogito-client-core/wiki/Development-Environment-Setup)
+  - [Setting up your development environment](https://github.com/recogito/recogito-client-core/wiki/Development-Environment-Setup)
   - [Creating custom editor widgets](https://github.com/recogito/recogito-client-core/wiki/Creating-Custom-Widgets)
 - [API Reference](https://github.com/recogito/recogito-client-core/wiki/API-Reference)
