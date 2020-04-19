@@ -39,9 +39,9 @@ The project source folder.
 - __index.js__ is the main exports file for the module
 - __WebAnnotation__ is a convenience class for working with 
   [W3C Web Annotations](https://www.w3.org/TR/annotation-model/)
-- __TextAnnotator__ is a React component that forms the head of RecogitoJS ,or other RecogitoJS-based 
-  custom text annotation tools. It holds application state and instantiates: a) the __Highlighter__, responsible
-  for rendering text highlights; b) the __SelectionHandler__, which handles text selection; c) the
+- __TextAnnotator__ is a React component that forms the head of RecogitoJS (or other RecogitoJS-based 
+  custom text annotation tools). It holds application state and instantiates: a) the __Highlighter__, 
+  responsible for rendering text highlights; b) the __SelectionHandler__, which handles text selection; c) the
   __RelationsLayer__ which contains code for rendering and and interactive drawing of relationship arrows
   on text annotatations; and d) the Editor popup that opens when an annotation is selected.
 
