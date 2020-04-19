@@ -11,13 +11,13 @@ __recogito-client-core__. To make this work, you have to `npm link` your local p
 ```shell
 $ cd recogito-client-core
 $ npm install 
-$ npm link
+$ npm link # Creates a global symlink
 $ cd ..
 
 # Procedure for RecogitoJS is identical
 $ cd annotorious
 $ npm install
-$ npm link @recogito/recogito-client-core
+$ npm link @recogito/recogito-client-core # Links to the global symlink
 
 # Annotorious now uses your local clone of recogito-client-core
 # instead of the latest published NPM package
