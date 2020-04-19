@@ -1,6 +1,6 @@
 To contribute to __recogito-client-core__, simply fork [our repository](https://github.com/recogito/recogito-client-core) and hack away. We welcome pull requests - both for our code, as well as for our documentation!
 
-## Building
+## Build Instructions
 
 - Clone the repository
 - Run `npm install` to download project dependencies
