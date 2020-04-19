@@ -14,7 +14,6 @@ $ npm install
 $ npm link # Creates a global symlink
 $ cd ..
 
-# Procedure for RecogitoJS is identical
 $ cd annotorious
 $ npm install
 $ npm link @recogito/recogito-client-core # Links to the global symlink
@@ -22,5 +21,7 @@ $ npm link @recogito/recogito-client-core # Links to the global symlink
 # Annotorious now uses your local clone of recogito-client-core
 # instead of the latest published NPM package
 $ npm start
+
+# Same procedure for RecogitoJS if needed
 ```
 
