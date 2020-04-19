@@ -25,5 +25,7 @@ $ npm link @recogito/recogito-client-core
 $ npm start
 ```
 
+# Understanding Editor Widgets
+
 
 
