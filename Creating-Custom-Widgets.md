@@ -48,7 +48,7 @@ some basic general concerns (like popup positioning and managing the editing sta
 to the outside world for listening to annotation create, update and delete events. Otherwise though, it 
 is just a shell for __widgets__.
 
-__Widgets__ are child components of the editor that implement a user interface representation to
+__Widgets__ are child components to the editor, and implement a user interface representation for
 particular types of __bodies__. For example, the 
 [CommentWidget](https://github.com/recogito/recogito-client-core/blob/master/src/editor/widgets/comment/CommentWidget.jsx)
 handles `TextualBody` nodes with purpose `commenting` or `replying`. The 
