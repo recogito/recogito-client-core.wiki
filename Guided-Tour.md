@@ -1,5 +1,5 @@
 __recogito-client-core__ is a utility module with core classes, functions and user interface components
-for building text and image annotation tools. 
+for building web annotation tools. 
 
 __recogito-client-core is not, and does not include, an actual application.__ If you are looking for a 
 ready-to-use annotation system, to just drop into your web page or app, you are probably looking for 
