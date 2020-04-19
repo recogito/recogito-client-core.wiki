@@ -42,14 +42,21 @@ purposes - `commenting` and `tagging`.
 
 # Editor Widgets
 
-
-...
-
 The [Editor](https://github.com/recogito/recogito-client-core/blob/master/src/editor/Editor.jsx) 
-is a [React](https://reactjs.org/) component that manages the popup that appears when an annotation
+in a [React](https://reactjs.org/) component that manages the popup that appears when an annotation
 is created or selected in RecogitoJS or Annotorious. It handles some basic general concerns (like
 popup positioning and managing the editing state), and provides an API to the outside world for listening 
 to annotation create, update and delete events, but is otherwise just a shell for __widgets__.
+
+Each widget has access to the full annotation, and can render user interface elements for those types 
+of bodies it is concerned with. For example, the 
+[CommentWidget](https://github.com/recogito/recogito-client-core/blob/master/src/editor/widgets/comment/CommentWidget.jsx)
+handles the `TextualBody` nodes with purpose `commenting` or `replying`, the 
+[TagWidget](https://github.com/recogito/recogito-client-core/blob/master/src/editor/widgets/tag/TagWidget.jsx)
+takes care of `TextualBody` nodes with purpose `tagging`.
+
+Want to support a new type of body? Make a new widget for it and attach it to the editor!
+
 
 ```jsx
 <Editor
@@ -67,13 +74,5 @@ to annotation create, update and delete events, but is otherwise just a shell fo
 
 When an application instantiates an editor, it can choose the __widgets__ to use by appending
 them as children (see above). The standard layout in RecogitoJS and Annotorious is an editor with two 
-widgets: the [CommentWidget](https://github.com/recogito/recogito-client-core/blob/master/src/editor/widgets/comment/CommentWidget.jsx) and the
-[TagWidget](https://github.com/recogito/recogito-client-core/blob/master/src/editor/widgets/tag/TagWidget.jsx).
-
-
-The way things work is that the editor is just a container for any number of "widgets". Each widgets gets the annotation (#W3C #WebAnno standard) and renders whatever parts it's concerned with.
-
-E.g. the tag widget takes care of all TextualBody nodes with purpose=tagging, the comment widget handles TextualBody nodes with purpose=commenting or replying, and so on. In other words: each widget is a GUI component for specific #WebAnno standard body types.
-
-Want to support a new type of body? Make a widget for it and attach it to the editor!
+widgets: the  and the
 
