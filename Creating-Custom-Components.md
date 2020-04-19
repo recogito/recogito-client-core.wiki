@@ -50,8 +50,7 @@ to annotation create, update and delete events, but is otherwise just a shell fo
 When an application instantiates an editor, it can choose the __widgets__ to use by appending
 them as children (see above). The standard layout in RecogitoJS and Annotorious is an editor with two 
 widgets: the [CommentWidget](https://github.com/recogito/recogito-client-core/blob/master/src/editor/widgets/comment/CommentWidget.jsx) and the
-[TagWidget](https://github.com/recogito/recogito-client-core/blob/master/src/editor/widgets/tag/TagWidget.jsx)
-(both part of recogito-client-core).
+[TagWidget](https://github.com/recogito/recogito-client-core/blob/master/src/editor/widgets/tag/TagWidget.jsx).
 
 
 
