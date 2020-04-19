@@ -1,4 +1,4 @@
-When working on __RecogitoJS__ or __Annotorious__, you might sometimes want to modify code in 
+When working on __RecogitoJS__ or __Annotorious__, you'll sometimes want to modify code in 
 __recogito-client-core__. To make this work, you have to `npm link` your local projects.
 
 - Clone the [RecogitoJS](https://github.com/recogito/recogito-js) and/or 
