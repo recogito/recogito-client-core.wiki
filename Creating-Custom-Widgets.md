@@ -5,7 +5,7 @@ To build your own extensions for the editor popup you need to familiarize yourse
 
 # Annotation Bodies
 
-```json
+```
 { 
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "id": "#ce0ed291-766b-4763-8e91-90ce1d04e706",
