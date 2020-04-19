@@ -1,5 +1,18 @@
 __!!! work in progress - just a draft doc with notes for now !!!__
 
+To build your own widgets for the editor popup you need to familiarize yourself with two concepts:
+
+- The [W3C Web Annotation](https://www.w3.org/TR/annotation-model/) concept of __annotation bodies__
+- Editor widgets
+
+# Annotation Bodies
+
+...
+
+# Editor Widgets
+
+...
+
 The [Editor](https://github.com/recogito/recogito-client-core/blob/master/src/editor/Editor.jsx) 
 is a [React](https://reactjs.org/) component that manages the popup that appears when an annotation
 is created or selected in RecogitoJS or Annotorious. It handles some basic general concerns (like
