@@ -3,9 +3,9 @@ To build your own extensions for the editor popup you need to familiarize yourse
 - The [W3C Web Annotation](https://www.w3.org/TR/annotation-model/) concept of __annotation bodies__
 - Editor __widgets__ and how they relate to annotation bodies
 
-# Annotation Bodies
-
 [[images/recogito-editor-example.png]]
+
+# Annotation Bodies
 
 In the terminology of the  [W3C Web Annotation](https://www.w3.org/TR/annotation-model/) spec, an 
 annotation consists of multiple __bodies__, data structures that each represent one piece of the
