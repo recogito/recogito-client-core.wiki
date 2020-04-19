@@ -1,1 +1,1 @@
-__[Back to recogito-client-core Wiki Home](https://github.com/recogito/recogito-client-core/wiki)__ | __[Annotorious Wiki](https://github.com/recogito/annotorious/wiki)__
+__[Back to recogito-client-core Wiki Home](https://github.com/recogito/recogito-client-core/wiki)__ | __[RecogitoJS Wiki](https://github.com/recogito/recogito-js/wiki)__ | __[Annotorious Wiki](https://github.com/recogito/annotorious/wiki)__
