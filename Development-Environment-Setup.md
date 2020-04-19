@@ -2,7 +2,7 @@ When working on RecogitoJS or Annotorious, you will often run into situations wh
 want to modify code in RecogitoJS/Annotorious, as well as in recogito-client-core. To make this
 work, you have to `npm link` your local projects.
 
-- Clone [RecogitoJS](https://github.com/recogito/recogito-js) and/or 
+- Clone the [RecogitoJS](https://github.com/recogito/recogito-js) and/or 
   [Annotorious](https://github.com/recogito/annotorious) repositories
 - Clone [this repository](https://github.com/recogito/recogito-client-core)
 - Run `npm install` in all repositories to install dependencies
