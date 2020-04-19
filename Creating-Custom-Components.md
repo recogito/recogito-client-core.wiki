@@ -27,5 +27,10 @@ $ npm start
 
 # Understanding Editor Widgets
 
+The [Editor](https://github.com/recogito/recogito-client-core/blob/master/src/editor/Editor.jsx) 
+is a [React](https://reactjs.org/) component that manages the popup that appears when an annotation
+is created or selected in RecogitoJS or Annotorious. It handles some basic general concerns (like
+popup positioning and managing the editing state), but is otherwise just a shell for __widgets__.
+
 
 
