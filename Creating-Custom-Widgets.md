@@ -38,7 +38,7 @@ encoded as one body in the data structure.
 }
 ```
 
-To specify the type of body, the W3C model has a `type` field, and an extra (optional) 
+To specify the body type, the W3C model has a `type` field, and an extra (optional) 
 `purpose`. For example, tags and comments are both of type `TextualBody`, but with different 
 purposes - `commenting` and `tagging`.
 
