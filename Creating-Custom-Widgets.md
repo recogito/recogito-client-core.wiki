@@ -57,6 +57,9 @@ takes care of `TextualBody` nodes with purpose `tagging`. Want to support a new 
 
 # The Editor React Component
 
+The Editor is a [React](https://reactjs.org/) component that is instantiated in the following way. In
+RecogitoJS, instantiation happens in the [TextAnnotator component](https://github.com/recogito/recogito-client-core/blob/master/src/TextAnnotator.jsx).
+
 ```jsx
 <Editor
   wrapperEl={this.props.wrapperEl}
