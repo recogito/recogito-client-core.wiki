@@ -45,17 +45,17 @@ purposes - `commenting` and `tagging`.
 The [Editor](https://github.com/recogito/recogito-client-core/blob/master/src/editor/Editor.jsx) 
 is the popup that appears when an annotation is selected in RecogitoJS or Annotorious. It handles 
 some basic general concerns (like popup positioning and managing the editing state), and provides an API
-to the outside world for listening to annotation create, update and delete events. Otherwise, it is just
-a shell for __widgets__.
+to the outside world for listening to annotation create, update and delete events. Otherwise though, it 
+is just a shell for __widgets__.
 
-Each widget has access to the full annotation, and can render user interface elements for those types 
-of bodies it is concerned with. For example, the 
+__Widgets__ provide a user interface representation to __bodies__. Each widget has access to the full
+annotation, and pick out the types of bodies it knows how to render. For example, the 
 [CommentWidget](https://github.com/recogito/recogito-client-core/blob/master/src/editor/widgets/comment/CommentWidget.jsx)
-handles the `TextualBody` nodes with purpose `commenting` or `replying`, the 
+handles `TextualBody` nodes with purpose `commenting` or `replying`. The 
 [TagWidget](https://github.com/recogito/recogito-client-core/blob/master/src/editor/widgets/tag/TagWidget.jsx)
 takes care of `TextualBody` nodes with purpose `tagging`.
 
-Want to support a new type of body? Make a new widget for it and attach it to the editor!
+Want to support a new type of body? Make a new widget for it!
 
 
 ```jsx
