@@ -57,6 +57,7 @@ takes care of `TextualBody` nodes with purpose `tagging`.
 
 Want to support a new type of body? Make a new widget for it!
 
+# The Editor React Component
 
 ```jsx
 <Editor
