@@ -46,7 +46,7 @@ The project source folder.
 
 ## 📁 highlighter
 
-The __Highlighter__ is responsible for rendering annotation highlights in text.
+The __Highlighter__ is responsible for rendering annotation highlights in text. The __Selection__ is a helper class that represents a __WebAnnotation__ in pre-created state.
 
 ## 📁 selection
 
