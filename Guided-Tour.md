@@ -46,7 +46,11 @@ The project source folder.
 
 ## 📁 highlighter
 
+The __Highlighter__ is responsible for rendering annotation highlights in text.
+
 ## 📁 selection
+
+The __SelectionHandler__ manages text selection behavior.
 
 ## 📁 relations
 
