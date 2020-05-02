@@ -60,4 +60,8 @@ The __relations__ folder contains the implementation of the SVG relationship dra
 
 # 📁 test
 
+Unit tests.
+
 # 📁 themes
+
+Contains the styles in [Sass](https://sass-lang.com/) format.
