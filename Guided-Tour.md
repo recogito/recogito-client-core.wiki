@@ -64,4 +64,4 @@ Unit tests.
 
 # 📁 themes
 
-Contains the styles in [Sass](https://sass-lang.com/) format.
+Styles in [Sass](https://sass-lang.com/) format.
