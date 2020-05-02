@@ -56,8 +56,6 @@ The __SelectionHandler__ manages text selection behavior. The __Selection__ is a
 
 The __relations__ folder contains the implementation of the SVG relationship drawing feature.
 
-## 📁 utils
-
 # 📁 test
 
 Unit tests.
