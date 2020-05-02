@@ -46,17 +46,18 @@ The project source folder.
 
 ## 📁 highlighter
 
-The __Highlighter__ is responsible for rendering annotation highlights in text. The __Selection__ is a helper class that represents a __WebAnnotation__ in pre-created state.
+The __Highlighter__ is responsible for rendering annotation highlights in text.
 
 ## 📁 selection
 
-The __SelectionHandler__ manages text selection behavior.
+The __SelectionHandler__ manages text selection behavior. The __Selection__ is a helper class that represents a __WebAnnotation__ in pre-created state.
 
 ## 📁 relations
+
+The __relations__ folder contains the implementation of the SVG relationship drawing feature.
 
 ## 📁 utils
 
 # 📁 test
 
 # 📁 themes
-
