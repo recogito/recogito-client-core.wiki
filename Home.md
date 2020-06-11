@@ -9,8 +9,7 @@ recogito-client-core. But if you want to build your own annotation tool from scr
 extend RecogitoJS or Annotorious with your own components, then you've come to the right place!
 
 __Table of Contents__
-
-- [Contributing](https://github.com/recogito/recogito-client-core/wiki/Contributing)
-  - [Guided tour of the codebase](https://github.com/recogito/recogito-client-core/wiki/Guided-Tour)
-  - [Setting up your development environment](https://github.com/recogito/recogito-client-core/wiki/Development-Environment-Setup)
-  - [Creating custom editor widgets](https://github.com/recogito/recogito-client-core/wiki/Creating-Custom-Widgets)
+ 
+- [Guided tour of the codebase](https://github.com/recogito/recogito-client-core/wiki/Guided-Tour)
+- [Setting up your development environment](https://github.com/recogito/recogito-client-core/wiki/Development-Environment-Setup)
+- [Creating custom editor widgets](https://github.com/recogito/recogito-client-core/wiki/Creating-Custom-Widgets)
